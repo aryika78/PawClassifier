@@ -34,21 +34,14 @@ It includes **data preprocessing, augmentation, normalization**, and **tuned hyp
 ### 💻 How to Run Locally
 
 #### 1. Clone the repository
-```bash
-git clone https://github.com/<your-username>/PawClassifier.git
-cd PawClassifier
-2. Create and activate a virtual environment
-bash
-Copy code
-python -m venv venv
-venv\Scripts\activate  # for Windows
+- git clone https://github.com/aryika78/PawClassifier.git
+- cd PawClassifier
+#### 2. Create and activate a virtual environment
+- python -m venv venv
+- venv\Scripts\activate  # for Windows
 # or
-source venv/bin/activate  # for macOS/Linux
-3. Install dependencies
-bash
-Copy code
+- source venv/bin/activate  # for macOS/Linux
+#### 3. Install dependencies
 pip install tensorflow keras numpy matplotlib
-4. Run the model
-bash
-Copy code
+#### 4. Run the model
 python main.py
